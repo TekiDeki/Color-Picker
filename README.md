@@ -8,7 +8,7 @@ Pick a color and convert between HEX, RGB and HSL. Single-file HTML/JS, zero dep
 - Convert between HEX, RGB and HSL formats
 - Copy any format with one click
 - Dark / light theme toggle
-- Works offline — everything runs in your browser
+- Works offline - everything runs in your browser
 - No upload, no server, no tracking
 
 ## Usage
