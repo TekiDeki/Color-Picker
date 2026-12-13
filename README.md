@@ -2,6 +2,10 @@
 
 Pick a color and convert between HEX, RGB and HSL. Single-file HTML/JS, zero dependencies, offline ready.
 
+Or visit the live version: https://tekideki.github.io/Color-Picker/
+
+Source: https://github.com/TekiDeki/Color-Picker
+
 ## Features
 
 - Pick any color with the native color picker
